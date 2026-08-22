@@ -1,3 +1,119 @@
+# How DHCP Client–Server Communication Works
+
+**DHCP** automatically provides a device with network configuration, such as:
+
+- IP address
+- Subnet mask
+- Default gateway
+- DNS server
+- Lease duration
+
+DHCP uses **UDP**:
+
+- Server: UDP port `67`
+- Client: UDP port `68`
+
+## DHCP DORA Process
+
+```text
+Client                         DHCP Server
+  |                                |
+  |---- DHCP Discover ------------>|
+  |<--- DHCP Offer --------------- |
+  |---- DHCP Request ------------->|
+  |<--- DHCP ACK ----------------- |
+```
+
+### 1. DHCP Discover
+
+When a device joins a network, it may not have an IP address. It broadcasts a DHCP Discover message:
+
+```text
+Source IP:      0.0.0.0
+Destination IP: 255.255.255.255
+Source port:    68
+Destination:    67
+```
+
+Meaning:
+
+```text
+Is there any DHCP server available?
+```
+
+### 2. DHCP Offer
+
+A DHCP server responds with an available configuration:
+
+```text
+Offered IP:      192.168.1.25
+Subnet mask:     255.255.255.0
+Gateway:         192.168.1.1
+DNS server:      8.8.8.8
+Lease time:      8 hours
+```
+
+### 3. DHCP Request
+
+The client selects an offer and broadcasts a DHCP Request:
+
+```text
+I want to use 192.168.1.25 from this DHCP server.
+```
+
+Other DHCP servers know their offers were not selected.
+
+### 4. DHCP ACK
+
+The selected DHCP server confirms the assignment with a DHCP ACK.
+
+The client can now use:
+
+```text
+IP address:      192.168.1.25
+Subnet mask:     255.255.255.0
+Default gateway: 192.168.1.1
+DNS server:      8.8.8.8
+```
+
+## DHCP Lease Renewal
+
+DHCP addresses are leased for a limited time. Before the lease expires, the client tries to renew it:
+
+```text
+Client → DHCP Server: DHCP Request
+DHCP Server → Client: DHCP ACK
+```
+
+If the original server is unavailable, the client may broadcast a request to another DHCP server.
+
+## DHCP Relay
+
+If the DHCP server is on another network, a **DHCP relay agent** forwards the request.
+
+```text
+DHCP Client
+    ↓ Broadcast
+Router / DHCP Relay
+    ↓ Unicast or routed request
+DHCP Server
+```
+
+Routers usually do not forward broadcasts by default, so DHCP relay is needed across different subnets.
+
+## Summary
+
+```text
+Discover → Offer → Request → Acknowledge
+```
+
+DHCP uses UDP to automatically assign network settings to clients.
+
+
+---------------------
+---------------------
+---------------------
+---------------------
 ## DHCP ##
 DHCP Protocol is called as dynamic host configuration protocol it defined in RFCs 2131 and 2132. It was designed in 1993.
 - It is a standard network protocol which is controlled by DHCP server. 

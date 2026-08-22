@@ -69,9 +69,9 @@ As a senior manager, I need to focus on the organization’s strategy and ensure
 --------------
 --------------
 ## how do you manage the high priority task in middle of the project execution
-- first of all i assit the riht impact of it is it a noise or having the real impact on the cutomer, revenue, security, complience outarge, who all waiting or impacted within org due to that work and what is their priorities againt it. 
+- first of all i assite the right impact of it is it a noise or having the real impact on the cutomer, revenue, security, complience outarge, who all waiting or impacted within org due to that work and what is their priorities againt it. 
 - if any higher priority task comes in middle of the project then i need to pay the attaintion to it and then i keep the few options to handle that in mind
--  identify the person or group who can solve it quickely even if we need to starch the littile bit on it provided i communicate to the perople that will be rewarded for it.
+-  identify the person or group who can solve it quickely even if we need to starch the little bit on it provided i communicate to the people that will be rewarded for it.
 - do i have the sufficent buffer in the project work which can help me to adjust with the priority work and also i make sure i communcate the plan in advace to the relevent stack holder about it.
 - do i have the option to loan few resources from other manager to help to solve the priorty work and then give the credit to the person if he or she willing to strach upon as an goal to provide cross team collboration
 
@@ -125,6 +125,7 @@ Create a small “tiger team” to handle the urgent task
 Keep the rest of the team focused on committed deliverables
 Use WIP limits (don’t open 10 new tasks at once)
 Ensure clear ownership: one person accountable for the urgent task
+
 7) Communicate immediately and clearly (stakeholders + team)
 Send a short update:
 
@@ -192,13 +193,24 @@ What I like most is **enabling people and execution**—helping engineers grow w
 ### what is the improvement you have brought into the team since you joined netapp
 - After joining the netapp, i have learned about the upgrade issues and challanges the orginazation were facing and also about the tiger team whoes aim was to provide the upgrade-revert solution and reduces the buzz in the fields
 - Based on the customer ASUP data analysis i have decided along with the team to worked upon the Pause issues related to panic issues which was the frequent upgrade revert issues in the field there were multiple patters so we decided to solve the highest priority issues, worked upon 6 differnt type of enchements which really bring the stabilty in the upgrade issue.
-- I had observerd the contractor team always dragging the bugs and issue for longer period of time and mutliple people in the team were not so productive because that the defect backlog was always high then i have worked with the team and 
-
-
-
+- I had observerd the contractor team always dragging the bugs and issue for longer period of time and mutliple people in the team were not so productive because that the defect backlog was always high then i have worked with the team and decided to bring down those defects so that we can always have the time to work more on enhacements rather than working on defects
+  
 ## how do you communicate with director and what are the aspect and things you share with your director in your one on one
+- I have always have one on one communication with him regularly, 
+i discuss about the current project direction which includes the current risk, mitigation, cross collborations, unplanned work which i am handling along with the project work
+
+i always discuss if any orgnizational startegy changes, breif about any future roadmap etc. customer and marketing meeting impact on the roadmap.
+
 
 ### how do u handle low performer in your team
+- when i notice some one is low performing i do few things like
+ - skip gap analysis
+ - if it needs specific training
+ - explaning the goal and expectations clrealy and with clarifications of doubts
+ - setting small milestones then the big goals and see if the person is able to adopt and see if the person is able to adopt and show case the improvement and result
+ - Provide the feedback and see if any trasectory if it is creating a prograsive path then it would be a good sign.
+
+ The next step is to provide
 
 ### have you done any layoff ?
 
