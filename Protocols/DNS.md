@@ -219,6 +219,8 @@ Upon loading the webpage, several DNS Servers are responsible for translating th
 - `Iterative Query`: Iterative Query is the query in which DNS Client wants the best answer possible from the DNS Server.
 - `Non-Recursive Query`: Non-Recursive Query is the query that occurs when a DNS Resolver queries a DNS Server for some record that has access to it because of the record that exists in its cache.
 
+The primary difference is that a recursive DNS query requires the DNS server to find the final answer for the client, while an iterative DNS query allows the server to return a referral to another server if it doesn't know the answer
+
 ### Types of Domain
 There are various kinds of domain:
 

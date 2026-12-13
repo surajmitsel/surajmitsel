@@ -1,3 +1,109 @@
+## What is a VLAN?
+
+A **VLAN (Virtual Local Area Network)** is a logical network created within a physical switch network. It divides one physical Layer 2 network into multiple separate logical networks.
+
+For example, a single switch can be divided into:
+
+```text
+VLAN 10 – Engineering
+VLAN 20 – Finance
+VLAN 30 – Guest users
+```
+
+Although all devices may be connected to the same physical switch, devices in different VLANs are logically separated.
+
+## Why are VLANs used?
+
+### 1. Network segmentation
+
+VLANs separate users, devices, or services into different broadcast domains.
+
+```text
+Engineering VLAN ──X── Finance VLAN
+```
+
+Devices in different VLANs cannot communicate directly at Layer 2.
+
+### 2. Improved security
+
+Sensitive systems can be isolated from general users or guest devices.
+
+For example:
+
+- Employee devices: VLAN 10
+- Servers: VLAN 20
+- Guest Wi-Fi: VLAN 30
+- Voice phones: VLAN 40
+
+Communication between these VLANs can be controlled using a router or Layer 3 switch with access-control rules.
+
+### 3. Reduced broadcast traffic
+
+Each VLAN creates a separate broadcast domain. A broadcast from VLAN 10 normally remains within VLAN 10 and does not reach VLAN 20 or VLAN 30.
+
+This reduces unnecessary traffic.
+
+### 4. Flexible network design
+
+Devices can belong to the same logical network even if they are connected to different physical switches or locations.
+
+### 5. Easier management
+
+VLANs allow administrators to organize networks based on function, department, security level, or application rather than physical location.
+
+## How VLANs work
+
+Each Ethernet frame can carry a **VLAN tag**, commonly defined by **IEEE 802.1Q**. The tag identifies the VLAN to which the frame belongs.
+
+```text
+[Destination MAC][Source MAC][802.1Q VLAN Tag][Payload]
+```
+
+A VLAN ID ranges from **0 to 4095**, although some values are reserved. Common VLAN IDs include:
+
+```text
+VLAN 10 – Engineering
+VLAN 20 – Finance
+VLAN 30 – Guest
+```
+
+## Access port and trunk port
+
+### Access port
+
+An access port normally carries traffic for one VLAN and is commonly connected to an end device.
+
+```text
+PC ─── Access Port ─── Switch
+       VLAN 10
+```
+
+### Trunk port
+
+A trunk port carries traffic for multiple VLANs between network devices. Frames are usually tagged with their VLAN ID.
+
+```text
+Switch A ═══ Trunk ═══ Switch B
+          VLAN 10, 20, 30
+```
+
+## Communication between VLANs
+
+Devices in different VLANs require **inter-VLAN routing** through a router or Layer 3 switch.
+
+```text
+VLAN 10 ──┐
+          ├── Layer 3 Switch/Router ── Controlled communication
+VLAN 20 ──┘
+```
+
+## Simple definition
+
+> A VLAN is a logical segmentation of a physical network that creates separate broadcast domains and improves network security, organization, and traffic management.
+-------------------------------------
+-------------------------------------
+-------------------------------------
+
 ### VLAN
 - VLAN stands for Virtual Local Area Network. It is a network technology that allows network administrators to logically segment a single physical network into multiple virtual networks. Each VLAN operates as if it were a separate physical network, even though devices in the same VLAN can be located physically anywhere on the underlying network.
 - VLAN is a custom network which is created from one or more local area networks. It enables a group of devices available in multiple networks to be combined into one logical network. The result becomes a virtual LAN that is administered like a physical LAN. The full form of VLAN is defined as Virtual Local Area Network.
